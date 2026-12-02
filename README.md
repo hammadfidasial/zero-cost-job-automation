@@ -6,6 +6,8 @@ A **$0/month**, privacy-first job application automation stack built on **Google
 
 Designed for individual job seekers and career consultants managing multi-client international or visa-sponsored job searches—without paid SaaS subscriptions, scraping bots, or auto-send risks.
 
+Read [the project case study](https://hammadfidasial.github.io/projects/zero-cost-job-automation/) for a concise overview of how the tracker, Gmail drafts, and portal application kits work together.
+
 ---
 
 ## Core Architecture & Safety Guardrails

@@ -146,7 +146,7 @@ Before running `Code.gs` or `SKILL.md`, complete these one-time manual steps so 
 ## 10-Minute Quickstart Setup
 
 1. **Prepare Google Drive:** Create a dedicated folder in the candidate's Google Drive containing `CV.pdf` and supporting documents (licenses, diplomas, language certificates).
-2. **Create the Google Sheet:** Set up the 6 tabs above and fill in `Settings` (`B2:B9`, `B12:B19`) and `Client Profile` (`B2:B6`).
+2. **Create the Google Sheet:** Create the five base tabs listed in the setup table and fill in `Settings` (`B2:B9`, `B12:B19`) and `Client Profile` (`B2:B6`). The script creates the sixth tab, `Portal Apply Kits`, when you first generate a portal application kit.
 3. **Install `Code.gs`:** Open **Extensions → Apps Script**, replace the default file contents with `Code.gs` (`Ctrl+A → Ctrl+V → Ctrl+S`), and reload the Google Sheet.
 4. **Authorize & Set API Key:**
    - Generate a free API key at [Google AI Studio](https://aistudio.google.com/).

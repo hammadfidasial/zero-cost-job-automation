@@ -1,3 +1,7 @@
+<a href="https://hammadfidasial.github.io/">
+  <img src="https://raw.githubusercontent.com/hammadfidasial/hammadfidasial/main/assets/editorial/profile-official-site.svg" width="100%" alt="Hammad Hussain’s portfolio">
+</a>
+
 <img width="2730" height="1536" alt="banner jpg" src="https://github.com/user-attachments/assets/701dc423-673d-4f1a-817b-0b437eaa475d" />
 
 # Zero-Cost Job Application Automation System (v3.4)
